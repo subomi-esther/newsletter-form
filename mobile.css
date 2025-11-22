@@ -1,0 +1,180 @@
+@font-face {
+    font-family: Roboto-bold;
+    src: url('assets/fonts/Roboto-Bold.ttf');
+}
+@font-face {
+    font-family: Roboto-regular;
+    src: url('/assets/fonts/Roboto-Regular.ttf');
+}
+body {
+    margin: 0;
+}
+main {
+    /* margin-top: 30%; */
+    background-color: white;
+    display: flex;
+    flex-direction: column-reverse;
+    /* width: 850px; */
+    /* display: flex; */
+    /* padding: 10px; */
+    border-radius: 20px;
+    justify-content: space-between;
+    
+}
+.desktopImg {
+    display: none;
+}
+
+
+h1 {
+    color: hsl(234, 29%, 20%);
+    font-family: Roboto-bold;
+    font-size: 36px;
+
+}
+p {
+  font-family: Roboto-regular;
+  color: rgb(36, 39, 66);
+
+ 
+}
+
+.newsletter {
+   padding: 20px;
+}
+
+.newsletter p {
+    width: 300px;
+}
+
+
+.list div {
+    display: flex;
+    line-height:15px;
+
+}
+.list p {
+    width: fit-content;
+}
+
+.list img {
+    margin-right: 10px;
+}
+
+
+
+
+form {
+    margin-top: 20px;
+    display: grid;
+    gap: 15px;
+
+}
+
+label {
+    font-family: Roboto-bold;
+    font-size: 15px;
+    color: hsl(234, 29%, 20%);
+
+}
+
+#inputMail {
+    border-radius:7px ;
+    outline: none;
+    border: 1px solid hsl(0, 0%,58%);
+    height: 50px;
+    padding-left: 15px;
+    color: rgb(65, 66, 36);
+    caret-color: rgb(2, 5, 35);
+    cursor:pointer;
+
+    
+}
+
+
+
+
+#inputMail::placeholder {
+    padding: 15px;
+   color:hsl(0, 0%,58%); ;
+}
+
+input[type=submit] {
+    background-color: #242742;
+    font-family: Roboto-bold;
+    margin-top: 10px;
+    height: 50px;
+    border-radius: 8px;
+    cursor:pointer;
+}
+input[value] {
+    color: white;
+}
+
+input[type=submit]:hover {
+    /* background-color: hsl(4, 100%, 67%); */
+    border: none;
+    background: linear-gradient(to right, #FF5672, hsl(4, 100%, 67%));
+        box-shadow: 2px 8px 20px 0px  rgb(202, 117, 131) ;
+
+
+}
+/* input[type=submit]:active{
+    background-color: cadetblue;
+} */
+
+#inputMail:user-invalid {
+    color:#FF5672 ;
+    border: 1px solid #FF5672;
+        background-color: #f9e4e7;
+
+}
+#successMessage {
+    background-color: white;
+    border-radius: 25px;
+    margin: 0;
+    padding: 200px 30px 30px 30px;
+    /* margin-top: 30px; */
+
+
+}
+
+#successMessage h1 {
+ color:#242742 ;
+    font-family: Roboto-bold;
+  font-size: 50px;
+}
+
+#successMessage p {
+    width: 350px;
+    font-family: Roboto-regular;
+    line-height: 25px;
+
+}
+span {
+    font-family: Roboto-bold;
+
+}
+
+button {
+    background-color: #242742;
+    font-family: Roboto-bold;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    width: 300px;
+    height: 50px;
+    margin-top: 100px;
+    }
+
+
+
+button:hover {
+    background: linear-gradient(to right, #FF5672, hsl(4, 100%, 67%));
+   border: none;
+   cursor: pointer;
+    box-shadow: 2px 8px 20px 0px  rgb(202, 117, 131) ;
+
+}
+
+

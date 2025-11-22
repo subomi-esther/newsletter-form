@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter</title>
+    <link rel="stylesheet" media="screen and (min-width: 750px)" href="index.css">
+    <link rel="stylesheet" media="screen and (max-width: 700px) "  href="mobile.css">
+</head>
+<body>
+
+    <main id="main">
+        <div class="newsletter">
+            <h1>Stay updated!</h1>
+            <p>Join 60,000+ managers receiving monthly updates on:</p>
+
+            <div class="list">
+                <div>
+                 <img src="assets/images/icon-list.svg" alt="" >   
+                 <p> Product discovery and building what matters</p>
+
+                </div>
+                <div>
+                 <img src="assets/images/icon-list.svg" alt="" >
+                 <p> Measuring to ensure updates are a success</p>
+
+                </div>
+                <div>
+                 <img src="assets/images/icon-list.svg" alt="" >
+                  <p>And much more!</p>
+
+                </div>
+               
+            </div>
+
+
+           <form id="form" class="newsletterform">
+            <label for="inputMail"> Email address</label>
+            <input type="email" required name="inputMail" placeholder="email@company.com" id="inputMail">
+            <input id="submitBtn" type="submit" value="Subscribe to monthly newsletter">
+           </form>
+
+        </div>
+
+        <div class="illustration">
+            <img class="desktopImg" src="assets/images/illustration-sign-up-desktop.svg" alt="">
+            <img class="mobileImg" src="assets/images/illustration-sign-up-mobile.svg" alt="">
+        </div>
+
+      
+        
+    </main>
+
+    <div id="successMessage" >
+        <img src="assets/images/icon-list.svg" width="40px" alt="">
+        <h1>Thanks for subscribing!</h1>
+        <p>A confirmation email has been sent to <span id="emailText">ash@lorencompany.com.</span> Please open it and click the button inside to confirm your subscription.</p>
+        <button id="dismissBtn" onclick="dismiss()">Dismiss message</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
